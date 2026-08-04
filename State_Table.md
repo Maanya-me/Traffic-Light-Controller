@@ -6,7 +6,7 @@
 - State 100 : Turn Road Green
 - State 101 : Side Road Green
 - State 110 : Transition from Side Road
-- State 111 : Reset/Error State
+
 
 ---
 
@@ -26,7 +26,7 @@
 | 101 | TSG | 110 | 100 | 100 | 100 | 001 |
 | 110 | TY' | 110 | 100 | 100 | 100 | 010 |
 | 110 | TY | 001 | 100 | 100 | 100 | 010 |
-| 111 | — | 000 | 000 | 000 | 000 | 000 |
+
 
 ---
 
